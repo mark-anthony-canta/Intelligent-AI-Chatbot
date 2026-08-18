@@ -1,0 +1,19 @@
+name: Repository safety
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  secret-and-private-file-check:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check tracked files
+        shell: pwsh
+        run: ./scripts/check-repository-safety.ps1

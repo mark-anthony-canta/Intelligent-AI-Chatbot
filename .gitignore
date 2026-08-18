@@ -1,0 +1,64 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Google credentials and OAuth tokens
+backend/credentials/*
+!backend/credentials/README.txt
+**/oauth-client.json
+**/token.json
+**/service-account*.json
+**/client-secret*.json
+**/client_secret*.json
+
+# Private runtime data, customer conversations, and generated KB content
+backend/data/*
+!backend/data/README.md
+deliverables/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Python
+.venv/
+venv/
+env/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node and Vite
+**/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
